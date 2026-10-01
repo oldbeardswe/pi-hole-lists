@@ -1,5 +1,5 @@
 # oldbeardswe
-# updated: 2026-04-10
+# updated: 2026-10-01
 
 
 # Firefox
@@ -11,17 +11,19 @@ push.services.mozilla.com
 
 
 # EUFY SECURITY
-app-shopping-eu-pr.eufy.com # Eufy security app shop
+# app-shopping-eu-pr.eufy.com # Eufy security app shop
 # app-house-eu-pr.eufy.com
 # app-news-eu-pr.eufy.com
 # mall-web-eu.eufy.com
 # pro-monitoring-eu-pr.eufy.com
+# m1.tuyaeu.com # Eufy app. Something with smarthome.
+# tuyaeu.com # Something with smarthome
 
 
 # Qualcomm China. Faster GPS lock but an privacy risk.
-xtrapath1.izatcloud.net
-xtrapath2.izatcloud.net
-xtrapath3.izatcloud.net
+# xtrapath1.izatcloud.net
+# xtrapath2.izatcloud.net
+# xtrapath3.izatcloud.net
 
 
 # Other
@@ -35,12 +37,10 @@ feed.ff.avast.com # Alarmclock Extreme android app
 flurry.com # Tracking
 fireoscaptiveportal.com
 firetvcaptiveportal.com
-m1.tuyaeu.com # Eufy app. Something with smarthome.
 mall-web-eu.eufy.com # Eufy security app shop
 nordgross.se # Bedrägeri
 tracking.aftonbladet.se
 tracking.expressen.se
-tuyaeu.com # Something with smarthome
 yandex.ru
 web.cmp.usercentrics.eu
 
