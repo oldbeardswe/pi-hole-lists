@@ -9,6 +9,7 @@ ads.mozilla.org
 detectportal.firefox.com # captive-portal
 firefox.settings.services.mozilla.com # settings sync and some telemetry collection
 push.services.mozilla.com
+support.mozilla.org
 
 # EUFY SECURITY
 # app-shopping-eu-pr.eufy.com # Eufy security app shop
@@ -25,6 +26,7 @@ xtrapath2.izatcloud.net
 xtrapath3.izatcloud.net
 
 # Other
+appleid.cdn-apple.com
 adjust.com # Tracking
 ads-router-eu.truecaller.com # Truecaller app
 analytics-fe.digital-cloud-prem.medallia.eu # Truecaller app
@@ -44,6 +46,11 @@ tracking.expressen.se
 v1.api.service.cmp.usercentrics.eu # cmp
 web.cmp.usercentrics.eu # cmp
 yandex.ru
+39b236c53ae6.edge.sdk.awswaf.com # telemetry
+39b236c53ae6.edge.captcha-sdk.awswaf.com
+csp.withgoogle.com
+cdn.cookielaw.org # test
+b5b249a2d117470a9e68f2cb0f8c9fec.vip1.huaweicloudwaf.com
 
 # Cachy OS
 mirror.cachy-arch.ru
