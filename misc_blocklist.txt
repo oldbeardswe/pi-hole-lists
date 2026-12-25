@@ -28,19 +28,22 @@ xtrapath3.izatcloud.net
 adjust.com # Tracking
 ads-router-eu.truecaller.com # Truecaller app
 analytics-fe.digital-cloud-prem.medallia.eu # Truecaller app
+api.usercentrics.eu # cmp
+app.usercentrics.eu # cmp
 cdon.com # Bedrägeri
 cdon.se # Bedrägeri
 cmp.heise.de
 feed.ff.avast.com # Alarmclock Extreme android app
-flurry.com # Tracking
 fireoscaptiveportal.com
 firetvcaptiveportal.com
+flurry.com # Tracking
 mall-web-eu.eufy.com # Eufy security app shop
 nordgross.se # Bedrägeri
 tracking.aftonbladet.se
 tracking.expressen.se
+v1.api.service.cmp.usercentrics.eu # cmp
+web.cmp.usercentrics.eu # cmp
 yandex.ru
-web.cmp.usercentrics.eu
 
 # Cachy OS
 mirror.cachy-arch.ru
