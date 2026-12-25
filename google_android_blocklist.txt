@@ -1,5 +1,5 @@
 # oldbeardswe
-# updated: 20260410
+# updated: 20261225
 
 # GOOGLE & ANDROID
 auditrecording-pa.googleapis.com # Telemetry
@@ -9,6 +9,9 @@ connectivitycheck.gstatic.com
 datasaver.googleapis.com # Chrome's "data saver" feature - perfectly sane to ping google all the time
 feedback-pa.googleapis.com # Telemetry
 firebaselogging-pa.googleapis.com # Telemetry
+fonts.googleapis.com # Take your fucking fonts and shove it up your ass!
+fonts.gstatic.com # Take your fucking fonts and shove it up your ass!
+fundingchoicesmessages.google.com
 goooooooooooooooooooooooooooooooooooooooooooooooooooooooooogle.com
 gvt2-cn.com # Chiiina
 gvt2.com # Telemetry
@@ -16,7 +19,8 @@ gvt3.com # Telemetry
 jnn-pa.googleapis.com # CMP storage
 playatoms-pa.googleapis.com # Google Play's measurement and analytics services
 regioninfo-pa.googleapis.com # Telemetry
+safebrowsing.googleapis.com
 sdk-frameworks.telemetry.mobileservice.googleapis.com # Telemetry
-supl.google.com # Secure User Plane Location. Faster GPS lock but not needed and a big privacy risk.
 suggestqueries.google.com
+supl.google.com # Secure User Plane Location. Faster GPS lock but not needed and a big privacy risk.
 www.goooooooooooooooooooooooooooooooooooooooooooooooooooooooooogle.com

@@ -1,14 +1,14 @@
 # oldbeardswe
-# updated: 2026-10-01
+# updated: 2026-12-25
 
+# Android
+epdg.epc.mnc001.mcc240.pub.3gppnetwork.org # Wifi-calling connecting to telia every fuckin second. Yeah right!
 
 # Firefox
 ads.mozilla.org
 detectportal.firefox.com # captive-portal
 firefox.settings.services.mozilla.com # settings sync and some telemetry collection
 push.services.mozilla.com
-
-
 
 # EUFY SECURITY
 # app-shopping-eu-pr.eufy.com # Eufy security app shop
@@ -19,12 +19,10 @@ push.services.mozilla.com
 # m1.tuyaeu.com # Eufy app. Something with smarthome.
 # tuyaeu.com # Something with smarthome
 
-
 # Qualcomm China. Faster GPS lock but an privacy risk.
-# xtrapath1.izatcloud.net
-# xtrapath2.izatcloud.net
-# xtrapath3.izatcloud.net
-
+xtrapath1.izatcloud.net
+xtrapath2.izatcloud.net
+xtrapath3.izatcloud.net
 
 # Other
 adjust.com # Tracking
@@ -43,7 +41,6 @@ tracking.aftonbladet.se
 tracking.expressen.se
 yandex.ru
 web.cmp.usercentrics.eu
-
 
 # Cachy OS
 mirror.cachy-arch.ru

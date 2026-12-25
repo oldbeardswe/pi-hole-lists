@@ -23,7 +23,6 @@ wd.microsoft.com
 wdcp.microsoft.com
 wdcpalt.microsoft.com
 
-
 # Microsoft Update Service (MU) and Windows Update Service (WU)
 # These services allow security intelligence and product updates
 ctldl.windowsupdate.com
@@ -33,7 +32,6 @@ update.microsoft.com
 windowsupdate.com
 windowsupdate.microsoft.com
 
-
 # Security intelligence updates Alternate Download Location (ADL)
 # Alt location for Microsoft Defender Antivirus Security intelligence updates
 definitionupdates.microsoft.com
@@ -42,11 +40,9 @@ download.windowsupdate.com
 fe3cr.delivery.mp.microsoft.com
 go.microsoft.com
 
-
 # Certificate Revocation List (CRL)
 # Windows use this list while creating the SSL connection to MAPS for updating the CRL
 crl.microsoft.com
-
 
 # Microsoft
 activity.windows.com # ea play on xbox
@@ -57,7 +53,6 @@ geo-prod.do.dsp.mp.microsoft.com
 msedge.api.cdp.microsoft.com # ms edge updater
 slscr.update.microsoft.com
 
-
 # GOOGLE YOUTUBE
 fonts.gstatic.com # YouTube buttons and graphics
 fundingchoicesmessages.google.com # ad stuff - can break sites - block in ublock origin instead
@@ -67,7 +62,6 @@ stats.g.doubleclick.net
 video-stats.l.google.com
 video-stats.video.google.com
 youtube-nocookie.com # youtube history
-
 
 # GOOGLE & ANDROID
 android.clients.google.com # Core for Google Account sync, Play Store, etc.
@@ -86,13 +80,11 @@ people.googleapis.com # Det offentliga API:et som utvecklare använder för att 
 play.googleapis.com # The core Play Services backend.
 reminders-pa.googleapis.com
 
-
 # Signal Messaging app
 giphy-proxy-production.whispersystems.org
 textsecure-service-whispersystems.org
 turn1.whispersystems.org
 whispersystems-textsecure-attachments.s3-accelerate.amazonaws.com
-
 
 # Other
 catalogue.smods.ru # game mods
