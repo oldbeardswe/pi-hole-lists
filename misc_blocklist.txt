@@ -51,6 +51,7 @@ yandex.ru
 csp.withgoogle.com
 cdn.cookielaw.org # test
 b5b249a2d117470a9e68f2cb0f8c9fec.vip1.huaweicloudwaf.com
+scontent.xx.fbcdn.net
 
 # Cachy OS
 mirror.cachy-arch.ru

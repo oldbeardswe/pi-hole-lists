@@ -73,9 +73,10 @@ firestore.googleapis.com
 googleapis.l.google.com # gmail
 location.googleapis.com # Google's Location Services. Blocking will break precise location in many apps.
 mtalk.google.com # Core function. Push notifications like google play store, signal app, gmail etc.
+ondevicesafety-pa.googleapis.com # safest to allow it, can get problems with banking otherwise
 pay-users-pa.googleapis.com # Google Pay/Wallet
-people-pa.googleapis.com # Den här adressen syns i nätverkstrafik när dina Google-appar synkroniserar kontakter i bakgrunden.
-people.googleapis.com # Det offentliga API:et som utvecklare använder för att bygga integrationer med Google Kontakter
+people-pa.googleapis.com # Synchronize contacts in background
+people.googleapis.com # Google Contacts integration
 play.googleapis.com # The core Play Services backend.
 reminders-pa.googleapis.com
 
